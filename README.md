@@ -27,6 +27,7 @@ Tic-Tac-Toe-Game/
 └── screenshots/
     └── game.png
 ```
+![Game Screenshot](game.png)
 
 ## How to Run
 
